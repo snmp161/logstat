@@ -8,7 +8,7 @@ permissions:
   contents: write        # needed to create the GitHub Release
 
 env:
-  GO_VERSION: "1.25"
+  GO_VERSION: "1.26"
   # Pinned for the same reason as in ci.yml, and it matters more here: this job
   # lints before it publishes, so an unpinned linter can fail a tag build months
   # after the code was written.

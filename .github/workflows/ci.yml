@@ -16,7 +16,7 @@ permissions:
   contents: read
 
 env:
-  GO_VERSION: "1.25"
+  GO_VERSION: "1.26"
   # Pinned, and the same versions the Makefile installs. With "latest" a new
   # linter release turns this red without a commit, and release.yml lints before
   # it publishes — that red would land on a tag.
